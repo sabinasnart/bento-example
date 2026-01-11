@@ -1,0 +1,166 @@
+body {
+    font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+    background: #fafafa;
+}
+
+.board-container {
+    padding: 20px;
+    width: 100%;
+    min-height: 100vh;
+    background: #fafafa;
+    box-sizing: border-box;
+}
+
+.board-header {
+    margin-bottom: 40px;
+    text-align: left;
+}
+
+.board-title {
+    padding: 20px 0 0 0;
+    font-size: 24px;
+    font-weight: 400;
+    color: #1a1a1a;
+    margin: 0;
+    letter-spacing: -0.5px;
+}
+
+/* мобильные устройства */
+@media (max-width: 768px) {
+    .board-container {
+        padding: 16px;
+    }
+
+    .board-header {
+        margin-bottom: 24px;
+    }
+
+    .board-title {
+        padding: 16px 0 0 0;
+        font-size: 20px;
+    }
+
+    .react-grid-layout {
+        margin: 0 -8px;
+        padding: 0 8px;
+    }
+}
+
+
+.card {
+    background: #ffffff;
+    border: 1px solid #e5e5e5;
+    border-radius: 4px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    overflow: hidden;
+}
+
+.card-handle {
+    background-color: #ffffff;
+    padding: 12px 16px;
+    border-bottom: 1px solid #e5e5e5;
+    cursor: move;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    user-select: none;
+}
+
+.card-icon {
+    color: #999;
+    font-size: 14px;
+    line-height: 1;
+}
+
+.card-title {
+    font-weight: 400;
+    color: #1a1a1a;
+    font-size: 13px;
+    letter-spacing: 0.2px;
+}
+
+.card-content {
+    flex: 1;
+    padding: 0;
+    display: flex;
+    align-items: stretch;
+    justify-content: stretch;
+    overflow: hidden;
+}
+
+.card-placeholder {
+    text-align: center;
+    color: #999;
+    font-size: 32px;
+    padding: 40px 20px;
+}
+
+.react-grid-layout {
+    position: relative;
+}
+
+.react-grid-item {
+    transition: all 0.3s ease;
+    transition-property: left, top, width, height;
+}
+
+.react-grid-item.cssTransforms {
+    transition-property: transform, width, height;
+}
+
+.react-grid-item.react-grid-placeholder {
+    background: #e5e5e5;
+    opacity: 0.3;
+    transition-duration: 100ms;
+    z-index: 2;
+    border-radius: 4px;
+}
+
+.youtube-container {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.youtube-container iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.map-container {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.instagram-container {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    overflow: auto;
+}
+
+.instagram-container blockquote.instagram-media {
+    background: #FFF;
+    border: 0;
+    border-radius: 3px;
+    box-shadow: 0 0 1px 0 rgba(0, 0, 0, 0.5), 0 1px 10px 0 rgba(0, 0, 0, 0.15);
+    margin: 1px;
+    max-width: 540px;
+    min-width: 326px;
+    padding: 0;
+    width: calc(100% - 2px);
+}
